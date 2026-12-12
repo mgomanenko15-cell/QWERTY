@@ -593,6 +593,29 @@
                 font-size: 16px;
             }
         }
+        .main-menu {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap:35px;
+            background: #1768b5;
+            padding: 16px 20px;
+            margin: 0;
+        }
+
+        .main-menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            fnt-weight: 600;
+            transition: 0.3s;
+        }
+
+        .main-menu a:hover {
+            color: #c8e3ff;
+            transform: translateY(-2px);
+        }
+        
     </style>
     <link rel="icon" type="image/jpeg" href="images/favicon.png.jpg">
 </head>
@@ -625,6 +648,13 @@
             </div>
         </div>
     </header>
+
+    <nav class="main-menu">
+        <a href="https://ria.ru/world/">В мире</a>
+        <a href="https://ria.ru/society/">Общество</a>
+        <a href="https://ria.ru/economy/">Экономика</a>
+        <a href="https://ria.ru/science/">Наука</a>
+    </nav>
     
     <main class="container">
         <article class="article">
