@@ -58,96 +58,71 @@
         }
 
         .site-header {
-            background: #ffffff;
-            color: #07345c;
-            border-bottom: 3px solid #111111;
-            border-top: 3px solid #d5d5d5;
+            background: #fff;
+            border-bottom: 3px solid #111;
             width: 100%;
         }
 
         .header-inner {
+            position: relative;
             width: min(100%-48px, 1170px);
-            min-height: 145px;
+            min-height: 120px;
             margin: 0 auto;
 
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 25px;
         }
 
         .brand {
             display: flex;
             align-items: center;
-            gap: 18px;
-
-            color: #07345c;
-            text-decoration: none;
-            font-size: clamp(25px, 5vw, 58px);
-            font-weight: 850;
-            letter-spacing: -1.5px;
-            white-space: nowrap;
+            z-index: 2;
         }
 
         .brand img {
-            width: 76px;
-            height: 76px;
-            object-fit: contain;
+            width: 75px;
+            height: 75px;
+            object-fit: cover;
+            border-radius: 50%;
         }
 
-        .brand span {
+        .brand-title {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+
             color: #07345c;
+            font-size: clamp(24px, 4vw, 48px);
+            font-weight:850;
+            white-space: nowrap;
+            text-align: center;
         }
 
         .header-actions {
             display: flex;
             align-items: center;
-            gap: 35px;
-        }
-
-        .header-icon {
-            width: 55px;
-            height: 55px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .header-icon svg {
-            width: 100%;
-            height: 100%;
-            fill: none;
-            stroke: #858585;
-            stroke-width: 3;
-            stroke-linecap: round;
-            stroke-linejoin: round;
+            gap: 25px;
+            z-index: 2;
         }
 
         @media (max-width: 600px) {
             .header-inner {
-                min-height: 90px;
-                width: calc(100%-24px);
-                gap: 10px;
-            }
-
-            .brand {
-                gap: 8px;
-                font-size: clamp(19px, 5vw, 28px);
-                letter-spacing: -0.7px;
+                min-height: 85px;
+                width: calc(100%-20px);
             }
 
             .brand img {
-                width:43px;
-                height: 43px;
+                width:45px;
+                height: 45px;
+            }
+
+            .brand-title {
+                font-size: clamp(18px, 4.5vw, 27px);
             }
 
             .header-actions {
-                gap: 10px;
-            }
-
-            .header-icon {
-                width: 32px;
-                height: 32px;
+                gap: 8px;
             }
         }
         
@@ -628,8 +603,11 @@
 
             <a href="index.html" class="brand">
                 <img src="images/favicon.png.jpg" >
-                <span>РИО НОВОСТИ</span>
             </a>
+            
+            <div class="brand-title">
+                РИО Новости
+            </div>
 
             <div class="header-actions">
                 <span class="header-icon" aria-label="Профиль">
